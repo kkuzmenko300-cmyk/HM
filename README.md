@@ -8,3 +8,4 @@ Quick start:
 2. Open `index.html` in a browser.
 
 Or use a remote image: change the `<img src="cat.jpg">` to the direct image URL (must be HTTPS).
+https://github.com/kkuzmenko300-cmyk/HM/blob/aac4328f7cafb1da63395c8ca650875bb6e076c9/38_afi_article1_caring-for-a-kitten-tips-for-the-first-month.webp
